@@ -1,0 +1,429 @@
+{
+  "project_name": "Chris Landry TAKAM NZOTCHA - Senior Dual Profile Portfolio",
+  "archetype": "THE_TACTICAL_SECURITY_ARCHITECT",
+  "target_aesthetic": "Dark, austere, sovereign cybersecurity atmosphere mixed with functional engineering rigor. Deep obsidian canvas with glowing phosphor terminal cyan and electric security amber accents, refined typography, and high-density technical bento.",
+  "language_support": {
+    "default": "fr",
+    "supported": ["fr", "en"],
+    "selector": "FR / EN interactive switch in fixed glass header"
+  },
+  "typography": {
+    "fonts": {
+      "heading": "Outfit, Clash Display, or Syne (fallback: sans-serif display)",
+      "mono": "JetBrains Mono, Fira Code, Source Code Pro (fallback: monospace)",
+      "body": "Plus Jakarta Sans, Manrope, or Inter (clean geometric body)"
+    },
+    "scale": {
+      "hero_h1": "text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight",
+      "section_h2": "text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight",
+      "sub_h3": "text-xl sm:text-2xl font-semibold tracking-normal",
+      "card_h4": "text-lg sm:text-xl font-medium",
+      "eyebrow": "text-xs font-mono uppercase tracking-[0.25em] text-emerald-400/90",
+      "body": "text-sm sm:text-base leading-relaxed text-zinc-300"
+    }
+  },
+  "colors": {
+    "theme": "dark_primary",
+    "background_base": "#08090C",
+    "background_card": "#0F1117",
+    "background_elevated": "#161922",
+    "border_subtle": "rgba(255, 255, 255, 0.08)",
+    "border_active": "rgba(16, 185, 129, 0.35)",
+    "primary_accent": "#10B981",
+    "primary_accent_glow": "rgba(16, 185, 129, 0.18)",
+    "secondary_cyber_blue": "#06B6D4",
+    "warning_amber": "#F59E0B",
+    "text_primary": "#F4F4F5",
+    "text_muted": "#A1A1AA",
+    "text_dimmed": "#71717A"
+  },
+  "brand_identity": {
+    "name": "Chris Landry TAKAM NZOTCHA",
+    "location": "Montréal, QC, Canada (Polytechnique Montréal)",
+    "title_fr": "Analyste Cybersécurité & Concepteur Technico-Fonctionnel",
+    "title_en": "Cybersecurity Analyst & Technical Functional Architect",
+    "monogram_svg": "CT Monogram inside a stylized cryptographic hexagon shield",
+    "status_badge": "DISPONIBLE À MONTRÉAL & HYBRIDE / CLEARANCE READY",
+    "certifications": [
+      {
+        "code": "COMPTIA_SEC_PLUS",
+        "title": "CompTIA Security+",
+        "year": "2026",
+        "issuer": "CompTIA",
+        "badge_color": "emerald",
+        "highlight": true
+      },
+      {
+        "code": "NACD_CYBER_AI",
+        "title": "Cyber Risk Oversight in the Age of AI",
+        "year": "2026",
+        "issuer": "NACD / Carnegie Mellon CERT",
+        "badge_color": "cyan",
+        "highlight": true
+      },
+      {
+        "code": "POLY_CYBER_2026",
+        "title": "Certificat Cybersécurité des Réseaux Informatiques",
+        "year": "Déc 2026",
+        "issuer": "Polytechnique Montréal",
+        "badge_color": "amber",
+        "highlight": true
+      },
+      {
+        "code": "MASTERS_SUPPTIC",
+        "title": "Master en Télécommunications & Réseaux",
+        "year": "2020",
+        "issuer": "SUP'PTIC",
+        "badge_color": "zinc",
+        "highlight": false
+      }
+    ]
+  },
+  "hero_direction": {
+    "headline_fr": "Sécuriser les architectures critiques. Aligner la technologie aux impératifs d'affaires.",
+    "headline_en": "Defending critical infrastructure. Bridging technical rigor with enterprise objectives.",
+    "tagline_fr": "Double expertise : Modélisation des menaces, audits de sécurité & analyse fonctionnelle de systèmes d'envergure.",
+    "tagline_en": "Dual-threat specialist: Threat modeling, tactical security audits & enterprise functional system design.",
+    "photo_treatment": "High-contrast tactical frame with glowing HUD coordinates, status ping indicator, and cyber security terminal backdrop overlay.",
+    "photo_url": "https://images.unsplash.com/photo-1560250097-0b93528c311a?crop=entropy&cs=srgb&fm=jpg&q=85",
+    "alternate_photo_url": "https://images.unsplash.com/photo-1675869940341-d495d49010b5?crop=entropy&cs=srgb&fm=jpg&q=85"
+  },
+  "double_profile_pillars": {
+    "pillar_1": {
+      "id": "cybersecurity",
+      "label_fr": "01. Cybersécurité & Défense",
+      "label_en": "01. Cybersecurity & Defense",
+      "badge": "POLYTECHNIQUE MONTRÉAL & COMPTIA",
+      "summary_fr": "Audit d'intrusion, détection SIEM, durcissement CIS, analyse de vulnérabilités et gouvernance des risques à l'ère de l'IA.",
+      "summary_en": "Penetration testing, SIEM detection engineering, CIS hardening, vulnerability assessment, and AI-era risk governance.",
+      "skills": [
+        "Splunk / SIEM Log Analysis",
+        "Nessus & OSINT Reconnaissance",
+        "Metasploit & EternalBlue Exploit Analysis",
+        "Wireshark Covert Channels Detection",
+        "Hardening CIS Benchmarks (Windows/Linux)",
+        "Threat Modeling (STRIDE / DREAD for e-voting)",
+        "SQL Injection & OWASP Top 10 Hardening",
+        "ISO 27001 / NIST CSF Alignment"
+      ]
+    },
+    "pillar_2": {
+      "id": "functional_analysis",
+      "label_fr": "02. Analyse Fonctionnelle & Projets",
+      "label_en": "02. Functional Analysis & Architecture",
+      "badge": "AGILE, UML & ENTERPRISE WORKFLOWS",
+      "summary_fr": "Cahiers des charges, cartographie des processus métiers, spécifications fonctionnelles détaillées et sécurisation 'Security by Design'.",
+      "summary_en": "Requirement engineering, business process mapping, detailed functional specifications, and Security by Design integration.",
+      "skills": [
+        "Spécifications Fonctionnelles Détaillées (SFD)",
+        "Modélisation BPMN 2.0 & Diagrammes UML",
+        "Animation d'Ateliers Métiers & Recette Utilisateur (UAT)",
+        "Gestion Backlog Jira / Confluence / Scrum",
+        "Architecture Microservices & API Contracts",
+        "Traçabilité Exigences & Matrices de Risques"
+      ]
+    }
+  },
+  "curated_projects": {
+    "functional_case_studies": [
+      {
+        "id": "agrimind-2026",
+        "title": "AgriMind AI",
+        "year": "2026",
+        "role": "Analyste Technico-Fonctionnel",
+        "scope": "Plateforme agricole prédictive assistée par IA & capteurs IoT",
+        "contributions": [
+          "Spécifications d'ingestion de flux télémétriques temps réel",
+          "Modélisation des règles de décision IA pour l'optimisation des rendements",
+          "Analyse des risques d'empoisonnement de données (Data Poisoning) et sécurisation des API"
+        ],
+        "tags": ["IA / Machine Learning", "IoT", "Spécifications SFD", "BPMN"]
+      },
+      {
+        "id": "tutorplatform-2025",
+        "title": "TutorPlatform",
+        "year": "2025",
+        "role": "Lead Analyse Fonctionnelle",
+        "scope": "Écosystème SaaS de tutorat et d'évaluation pédagogique en ligne",
+        "contributions": [
+          "Cartographie des parcours étudiants/formateurs et gestion des flux de paiement",
+          "Conformité RGPD / Loi 25 québécoise pour la protection des données d'apprentissage",
+          "Recette fonctionnelle automatisée et orchestration des sprints de livraison"
+        ],
+        "tags": ["SaaS EdTech", "Loi 25 / RGPD", "User Journey", "Jira"]
+      },
+      {
+        "id": "trustfactory-2022",
+        "title": "Trustfactory",
+        "year": "2022",
+        "role": "Analyste Systèmes & Sécurité",
+        "scope": "Plateforme de certification de documents numériques et signature électronique",
+        "contributions": [
+          "Spécification des protocoles de signature cryptographique et horodatage certifié",
+          "Gestion des identités IAM et des matrices de contrôle d'accès RBAC",
+          "Rédaction des scénarios de tests d'intégrité de la chaîne de confiance"
+        ],
+        "tags": ["PKI", "Signature Électronique", "IAM / RBAC", "UML"]
+      },
+      {
+        "id": "shoppy-2020",
+        "title": "Shoppy Marketspace",
+        "year": "2020",
+        "role": "Analyste Fonctionnel & Support Applicatif",
+        "scope": "Marketplace e-commerce multi-vendeurs avec gestion logistique",
+        "contributions": [
+          "Définition des flux de commande, reversement vendeurs et passerelles de paiement",
+          "Audit fonctionnel des incidents et réduction du temps de résolution support de 40%"
+        ],
+        "tags": ["E-Commerce", "Paiement en ligne", "Workflows", "API REST"]
+      },
+      {
+        "id": "lidms-2018",
+        "title": "LiDMS",
+        "year": "2018",
+        "role": "Concepteur Fonctionnel Junior",
+        "scope": "Système de gestion informatisée de laboratoires & distribution médicale",
+        "contributions": [
+          "Recueil du besoin auprès du personnel hospitalier et schéma de base de données relationnelle",
+          "Déploiement initial et formation des opérateurs métiers"
+        ],
+        "tags": ["Santé / Médical", "Gestion Documentaire", "Bases de Données"]
+      }
+    ],
+    "cyber_labs_polytechnique": [
+      {
+        "id": "threat-model-evoting",
+        "title": "Modélisation des Menaces - Système de Vote Électronique",
+        "context": "Projet Académique Majeur - Polytechnique Montréal",
+        "tech": "STRIDE, DREAD, Microsoft Threat Modeling Tool",
+        "deliverable": "Cartographie complète des vecteurs d'attaque (Man-in-the-Middle, altération des urnes cryptographiques, déni de service) et matrice de contre-mesures formelles."
+      },
+      {
+        "id": "eternalblue-tryhackme",
+        "title": "Exploitation & Patching EternalBlue (MS17-010)",
+        "context": "Laboratoire Pentest & Rétro-ingénierie",
+        "tech": "Metasploit, Nmap, SMBv1 Analysis, Windows Kernel",
+        "deliverable": "Exploitation contrôlée en environnement isolé, analyse de la mémoire tampon, et mise en place du durcissement par désactivation SMBv1 et GPO."
+      },
+      {
+        "id": "splunk-siem-soc",
+        "title": "Détection d'Intrusions & Corrélation Splunk SIEM",
+        "context": "Simulations SOC Défensif",
+        "tech": "Splunk Enterprise, Sysmon, Windows Event Logs, Linux Auth",
+        "deliverable": "Création de règles de détection pour attaques par force brute, mouvements latéraux (Pass-the-Hash) et exfiltration anormale de données."
+      },
+      {
+        "id": "wireshark-covert",
+        "title": "Détection de Canaux Cachés & Exfiltration DNS/ICMP",
+        "context": "Analyse Forensique Réseau",
+        "tech": "Wireshark, Tshark, Scapy, Packet Analysis",
+        "deliverable": "Identification de charges utiles stéganographiques et requêtes DNS tunnelisées, écriture de signatures de filtrage Snort/Suricata."
+      },
+      {
+        "id": "sql-hardening",
+        "title": "Sécurisation Applicative & Durcissement SQL Server",
+        "context": "Sécurité des Données Entreprise",
+        "tech": "Microsoft SQL Server, CIS Benchmarks, Transparent Data Encryption (TDE)",
+        "deliverable": "Audit de configuration contre les CIS Benchmarks, paramétrage du principe du moindre privilège, et protection contre les injections SQL par requêtes préparées."
+      },
+      {
+        "id": "osint-nessus-audit",
+        "title": "Reconnaissance OSINT & Campagne de Vulnérabilité Nessus",
+        "context": "Audit de Surface d'Attaque Externe",
+        "tech": "Nessus Professional, theHarvester, Shodan, Maltego",
+        "deliverable": "Rapport exécutif pour la direction générale avec hiérarchisation CVSS v3.1 et plan d'atténuation tactique par jalons prioritaires."
+      }
+    ]
+  },
+  "work_experience": [
+    {
+      "period": "2022 - 2025",
+      "company": "Sofot BTP",
+      "role": "Technicien Systèmes, Réseaux & Support Opérationnel",
+      "location": "Montréal / Hybride",
+      "bullets_fr": [
+        "Administration de l'infrastructure informatique (Postes de travail, serveurs locaux, sauvegardes chiffrées)",
+        "Gestion des accès utilisateurs et sensibilisation des collaborateurs aux risques de phishing et ingénierie sociale",
+        "Maintien de la continuité d'activité (PCA/PRA) et assistance technique de niveau 1 à 3"
+      ],
+      "bullets_en": [
+        "System and network infrastructure administration (Endpoints, local servers, encrypted backup routines)",
+        "User access management and employee cybersecurity awareness campaigns against phishing",
+        "Business continuity maintenance (BCP/DRP) and tier 1-3 operational technical support"
+      ]
+    },
+    {
+      "period": "2020 - 2022",
+      "company": "Shoppy",
+      "role": "Support Applicatif & Gestionnaire des Incidents Métiers",
+      "location": "Montréal / Télé-travail",
+      "bullets_fr": [
+        "Diagnostic et résolution d'incidents applicatifs complexes sur la plateforme marchande",
+        "Coordination directe avec les équipes de développement pour la priorisation des correctifs de sécurité et bugs",
+        "Rédaction de guides d'utilisation et de fiches de procédures standardisées"
+      ],
+      "bullets_en": [
+        "Diagnosis and resolution of complex application incidents on the e-commerce engine",
+        "Liaison with engineering teams to prioritize security patches and critical defects",
+        "Authored operational runbooks and user documentation for merchants"
+      ]
+    },
+    {
+      "period": "2024 - Présent",
+      "company": "RACc / IMC2",
+      "role": "Volontaire & Membre Actif",
+      "location": "Montréal, QC",
+      "bullets_fr": [
+        "Participation active aux initiatives de sensibilisation à la résilience technologique et cybersécurité communautaire"
+      ],
+      "bullets_en": [
+        "Active contributor to community cybersecurity awareness and technological resilience initiatives"
+      ]
+    }
+  ],
+  "contact_channels": {
+    "email": "chrislandry.takam@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/chris-landry-takam/",
+    "github": "https://github.com/chrislandry-cyber",
+    "location": "Montréal, Québec, Canada",
+    "cv_download_label_fr": "Télécharger le CV (PDF)",
+    "cv_download_label_en": "Download Resume (PDF)"
+  },
+  "interactive_components": [
+    {
+      "name": "NavigationHeader",
+      "description": "Sticky blurred glass nav with custom CT Monogram SVG logo, anchors to [Profil, Projets, Labs Cyber, Expérience, Certifications, Contact], and active FR/EN switch with subtle tactile feedback.",
+      "data_testids": [
+        "nav-header",
+        "nav-logo-monogram",
+        "nav-link-profile",
+        "nav-link-projects",
+        "nav-link-cyberlabs",
+        "nav-link-experience",
+        "nav-link-certifications",
+        "nav-link-contact",
+        "lang-toggle-button"
+      ]
+    },
+    {
+      "name": "HeroSection",
+      "description": "Awwwards-grade visual impact with masked kinetic text reveal using Framer Motion, professional portrait of Chris Landry with glowing status HUD frame, tactical availability badge, and quick CTA buttons.",
+      "data_testids": [
+        "hero-section",
+        "hero-headline",
+        "hero-status-pill",
+        "hero-portrait-image",
+        "hero-cta-contact",
+        "hero-cta-projects"
+      ]
+    },
+    {
+      "name": "ProfileMatrixTabs",
+      "description": "Dual-profile switcher allowing the recruiter to toggle between 'Analyse Fonctionnelle & Projets' and 'Cybersécurité & Audit Défensif', highlighting overlapping strengths.",
+      "data_testids": [
+        "profile-matrix-section",
+        "tab-cybersecurity",
+        "tab-functional-analysis",
+        "profile-skills-grid"
+      ]
+    },
+    {
+      "name": "ProjectsTimelineShowcase",
+      "description": "Bento grid of enterprise projects (AgriMind AI 2026, TutorPlatform 2025, Trustfactory 2022, Shoppy 2020, LiDMS 2018) with detailed metrics, deliverables, and tags.",
+      "data_testids": [
+        "projects-section",
+        "project-card-agrimind-2026",
+        "project-card-tutorplatform-2025",
+        "project-card-trustfactory-2022",
+        "project-card-shoppy-2020",
+        "project-card-lidms-2018"
+      ]
+    },
+    {
+      "name": "CyberLabsTerminalGrid",
+      "description": "Technical lab dossier representing academic & practical penetration testing / SIEM / hardening labs from Polytechnique Montréal with terminal-styled command blocks.",
+      "data_testids": [
+        "cyberlabs-section",
+        "cyberlab-card-threat-model-evoting",
+        "cyberlab-card-eternalblue-tryhackme",
+        "cyberlab-card-splunk-siem-soc",
+        "cyberlab-card-wireshark-covert",
+        "cyberlab-card-sql-hardening",
+        "cyberlab-card-osint-nessus-audit"
+      ]
+    },
+    {
+      "name": "CertificationsBanner",
+      "description": "High-visibility credentials block spotlighting CompTIA Security+, NACD Cyber Risk in Age of AI, Certificat Polytechnique Montréal Déc 2026, Master SUP'PTIC.",
+      "data_testids": [
+        "certifications-section",
+        "cert-badge-comptia",
+        "cert-badge-nacd",
+        "cert-badge-polytechnique",
+        "cert-badge-supptic"
+      ]
+    },
+    {
+      "name": "ExperienceEducationSection",
+      "description": "Structured dual-column timeline mapping Sofot BTP, Shoppy, RACc volunteer work alongside academic credentials.",
+      "data_testids": [
+        "experience-section",
+        "experience-timeline",
+        "education-timeline"
+      ]
+    },
+    {
+      "name": "ContactHub",
+      "description": "Clean, direct professional contact drawer with verified links (Email, LinkedIn, GitHub, Location) and prompt resume download trigger.",
+      "data_testids": [
+        "contact-section",
+        "contact-email-link",
+        "contact-linkedin-link",
+        "contact-github-link",
+        "contact-cv-download-button"
+      ]
+    },
+    {
+      "name": "FooterEditorialMarquee",
+      "description": "Subtle slow horizontal marquee citing core security principles (CONFIDENTIALITY • INTEGRITY • AVAILABILITY • LEAST PRIVILEGE • DEFENSE IN DEPTH) and copyright notice.",
+      "data_testids": [
+        "footer-section",
+        "editorial-marquee"
+      ]
+    }
+  ],
+  "image_urls": {
+    "hero_portrait": {
+      "url": "https://images.unsplash.com/photo-1560250097-0b93528c311a?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "description": "Professional executive tech portrait in suited attire with architectural lighting",
+      "category": "hero_profile_portrait"
+    },
+    "datacenter_tactical_bg": {
+      "url": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "description": "Blue optical network patch array and server chassis representing data center security",
+      "category": "cyber_lab_background"
+    },
+    "server_infrastructure": {
+      "url": "https://images.unsplash.com/photo-1695668548342-c0c1ad479aee?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "description": "Server rack illuminated in security green and deep black ambient",
+      "category": "datacenter_accent"
+    },
+    "montreal_campus": {
+      "url": "https://images.pexels.com/photos/16981588/pexels-photo-16981588.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Modern urban architecture in Montreal representing university & tech ecosystem",
+      "category": "location_montreal_accent"
+    }
+  },
+  "instructions_to_main_agent": [
+    "Build a production-grade, highly polished single-page React portfolio for Chris Landry TAKAM NZOTCHA.",
+    "Implement the FR / EN language switch with seamless instant translation across all sections without page reload.",
+    "Ensure the hero has a kinetic entrance with Framer Motion, a custom SVG monogram 'CT' favicon and header logo, and an interactive status badge.",
+    "Implement the Dual-Profile tabbed selector so recruiters can immediately focus on either 'Cybersécurité' or 'Analyse Fonctionnelle', or view the unified synergy.",
+    "Showcase all 5 functional case studies (AgriMind AI 2026, TutorPlatform 2025, Trustfactory 2022, Shoppy 2020, LiDMS 2018) with concrete deliverables and methodologies.",
+    "Feature all 6 Polytechnique Montréal cybersecurity lab dossiers with technical tags (Splunk, Nessus, EternalBlue, STRIDE/DREAD, Wireshark, SQL Server Hardening).",
+    "Spotlight the 4 credentials with special prominence for CompTIA Security+ (2026) and NACD Cyber Risk in the Age of AI (2026).",
+    "Use Lenis for smooth scrolling momentum and framer-motion for viewport entry animations.",
+    "Never use pure transparent backgrounds on navigation or overlays; use high-opacity dark glass (bg-zinc-950/85 backdrop-blur-xl border-b border-white/10).",
+    "Attach all data-testid attributes listed in this document to interactive buttons, links, tabs, and project cards."
+  ]
+}
