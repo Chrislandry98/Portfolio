@@ -51,7 +51,6 @@ export const Profile = () => {
           <div className="grid sm:grid-cols-2 lg:grid-cols-5 border-t border-white/10">
             {profile.method.map((m, i) => (
               <Reveal key={i} delay={i * 0.08} className="method-cell group" data-testid={`method-step-${i + 1}`}>
-                <span className="font-mono text-xs text-zinc-500 group-hover:text-emerald-400 transition-colors">0{i + 1}</span>
                 <h3 className="font-display text-2xl text-zinc-50 mt-6 mb-3">{t(m.t)}</h3>
                 <p className="text-sm text-zinc-400 leading-relaxed">{t(m.d)}</p>
               </Reveal>

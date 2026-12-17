@@ -41,7 +41,7 @@ export const Nav = () => {
         <div data-testid="nav-mobile-menu" className="lg:hidden border-t border-white/10 bg-[#08090C] px-5 py-6 flex flex-col gap-5">
           {LINKS.map((id, i) => (
             <button key={id} data-testid={`nav-mobile-link-${id}`} onClick={() => go(id)} className="text-left font-display text-2xl text-zinc-100">
-              <span className="font-mono text-xs text-emerald-400 mr-3">0{i + 1}</span>{t(ui.nav[id])}
+              {t(ui.nav[id])}
             </button>
           ))}
         </div>

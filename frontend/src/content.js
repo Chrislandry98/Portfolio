@@ -39,7 +39,7 @@ export const marquee = [
 ];
 
 export const profile = {
-  eyebrow: L("01 — Double profil", "01 — Dual profile"),
+  eyebrow: L("Double profil", "Dual profile"),
   title: L("Deux expertises, une même rigueur.", "Two areas of expertise, one standard of rigor."),
   pillars: [
     {
@@ -90,7 +90,7 @@ export const profile = {
 };
 
 export const certs = {
-  eyebrow: L("02 — Certifications & formation", "02 — Certifications & education"),
+  eyebrow: L("Certifications & formation", "Certifications & education"),
   title: L("Des acquis certifiés.", "Certified credentials."),
   items: [
     { id: "comptia", code: "SEC+", name: "CompTIA Security+", issuer: "CompTIA", year: "2026", kind: L("Certification", "Certification"), tone: "emerald" },
@@ -101,7 +101,7 @@ export const certs = {
 };
 
 export const projects = {
-  eyebrow: L("03 — Projets", "03 — Projects"),
+  eyebrow: L("Projets", "Projects"),
   title: L("Du besoin à la solution.", "From need to solution."),
   hint: L("Cliquez sur un projet pour le détail", "Click a project for details"),
   labels: {
@@ -208,7 +208,7 @@ export const projects = {
 };
 
 export const labs = {
-  eyebrow: L("04 — Labs cybersécurité", "04 — Cybersecurity labs"),
+  eyebrow: L("Labs cybersécurité", "Cybersecurity labs"),
   title: L("Polytechnique Montréal, en pratique.", "Polytechnique Montréal, hands-on."),
   sub: L("Projets académiques — Certificat en analyse et cybersécurité opérationnelle", "Academic projects — Certificate in Operational Cybersecurity Analysis"),
   items: [
@@ -225,7 +225,7 @@ export const labs = {
 };
 
 export const experience = {
-  eyebrow: L("05 — Parcours", "05 — Experience"),
+  eyebrow: L("Parcours", "Experience"),
   title: L("Expérience terrain.", "Field experience."),
   items: [
     { id: "racc", period: L("Depuis oct. 2026", "Since Oct. 2026"), role: L("Bénévole — Réseau d'Assistance Cybercitoyen (RACc)", "Volunteer — Cyber-Citizen Assistance Network (RACc)"), org: "IMC2 — Institut multidisciplinaire en cybersécurité et cyberrésilience", bullets: [L("Accompagnement des OBNL et organismes communautaires", "Supporting non-profits and community organisations"), L("Audit et gestion des risques ; sensibilisation et amélioration de la posture de cybersécurité", "Risk audit and management; awareness and cybersecurity posture improvement")] },
@@ -244,7 +244,7 @@ export const experience = {
 };
 
 export const contactCopy = {
-  eyebrow: L("06 — Contact", "06 — Contact"),
+  eyebrow: L("Contact", "Contact"),
   title: L("Travaillons ensemble.", "Let's work together."),
   sub: L(
     "Je souhaite mettre à profit mon double profil dans une équipe où il faut comprendre les besoins, sécuriser les systèmes et faire évoluer les solutions numériques.",

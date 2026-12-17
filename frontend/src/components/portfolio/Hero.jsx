@@ -67,18 +67,16 @@ export const Hero = () => {
             <span className="relative flex h-2 w-2"><span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" /><span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400" /></span>
             {t(ui.status)}
           </motion.div>
-          <h1 data-testid="hero-headline" className="font-display font-semibold uppercase tracking-[-0.03em] leading-[0.88] text-[15vw] sm:text-[12vw] lg:text-[7.4vw] xl:text-[7rem] text-zinc-50">
+          <h1 data-testid="hero-headline" className="font-display font-semibold tracking-[-0.03em] leading-[1.05] text-[15vw] sm:text-[12vw] lg:text-[7.4vw] xl:text-[7rem] text-zinc-50">
             {LINES.map((l, i) => (
               <MaskLine key={l} i={i} className={i === 2 ? "text-emerald-400" : ""}>{l}</MaskLine>
             ))}
           </h1>
           <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 1, delay: 1 }} className="mt-10 grid sm:grid-cols-2 gap-6 max-w-2xl">
             <div className="border-l border-emerald-500/60 pl-4">
-              <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-emerald-400 mb-1">01</p>
               <p className="text-zinc-100 font-medium">{t(ui.role1)}</p>
             </div>
             <div className="border-l border-amber-500/60 pl-4">
-              <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-amber-400 mb-1">02</p>
               <p className="text-zinc-100 font-medium">{t(ui.role2)}</p>
             </div>
           </motion.div>

@@ -16,14 +16,17 @@ body {
   margin: 0;
   background: var(--bg);
   color: #F4F4F5;
-  font-family: "Manrope", sans-serif;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
 }
 ::selection { background: #10B981; color: #08090C; }
 
-.font-display { font-family: "Syne", sans-serif; }
-.font-mono { font-family: "JetBrains Mono", monospace; }
+.font-display { font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif; }
+.font-mono { font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif; }
+/* Look plus naturel : pas de majuscules espacées */
+.uppercase { text-transform: none !important; }
+[class*="tracking-[0."] { letter-spacing: 0.01em !important; }
 
 .section { padding: 7rem 0; position: relative; }
 @media (min-width: 768px) { .section { padding: 10rem 0; } }
@@ -31,10 +34,10 @@ body {
 @media (min-width: 768px) { .wrap { padding: 0 2.5rem; } }
 
 .eyebrow {
-  font-family: "JetBrains Mono", monospace;
-  font-size: 0.75rem;
-  text-transform: uppercase;
-  letter-spacing: 0.25em;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0;
   color: #34D399;
 }
 
@@ -111,7 +114,7 @@ body {
 .project-row { border-bottom: 1px solid rgba(255,255,255,0.1); transition: background-color .4s; }
 .project-row.is-open { background: linear-gradient(to bottom, rgba(16,185,129,0.04), transparent); }
 .chip {
-  font-family: "JetBrains Mono", monospace; font-size: 0.75rem; color: #D4D4D8;
+  font-family: "Inter", system-ui, sans-serif; font-size: 0.8rem; color: #D4D4D8;
   border: 1px solid rgba(255,255,255,0.14); border-radius: 9999px; padding: 0.35rem 0.85rem;
 }
 
